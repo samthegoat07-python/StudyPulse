@@ -1,0 +1,6 @@
+{
+  "name": "StudyPulse",
+  "description": "AI-powered personalized study planner, Google Calendar sync, distraction blocker, gamified quizzes & rewards for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
